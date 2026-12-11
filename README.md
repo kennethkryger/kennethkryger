@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Kenneth 👋
 
-<!--
-**kennethkryger/kennethkryger** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a freelance software consultant based in Denmark, and I've been building software for 20+ years.
 
-Here are some ideas to get you started:
+- 🏗️ I work on **microservices, Domain-Driven Design, event sourcing and DevOps**
+- 💼 My clients have been in energy trading, banking and online marketplaces
+- 💻 My main language is **C#**
+- 🌱 I'm currently learning Swift
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Away from the keyboard
+
+- ⚽ I'm a football fan and follow the Danish Superliga and La Liga closely
+- 🚴 I'm a keen cyclist
+- 🎗️ I'm riding **Cykelnerven** in 2027 for the 6th time to raise money for the fight against MS. [Support my ride →](https://forenverdenudensclerose.com)
